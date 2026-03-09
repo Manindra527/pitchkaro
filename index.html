@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Karo Pitch by Karo Startup helps founders pitch better, connect with investors, and grow through a strong startup community."
+    />
+    <meta name="theme-color" content="#ff9933" />
+    <title>Karo Pitch | India's Startup Storytelling and Pitch Network</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true">
+      <div class="bg-shape shape-a"></div>
+      <div class="bg-shape shape-b"></div>
+      <div class="bg-shape shape-c"></div>
+      <div class="noise"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="top-strip">
+        <p>Helping startups from Tier-2 and Tier-3 Cities of India to reach the right network faster.</p>
+      </div>
+      <div class="header-main">
+        <a href="#home" class="brand">
+          <span class="brand-mark">KP</span>
+          <span class="brand-text">
+            <strong>Karo Pitch</strong>
+            <small>by Karo Startup</small>
+          </span>
+        </a>
+
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mainNav">
+          Menu
+        </button>
+
+        <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#what-we-do">What We Do</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#who-can-apply">Who Can Apply</a>
+          <a href="#investors">Investors</a>
+          <a href="#startups">Startups</a>
+          <a href="#contact" class="nav-cta">Pitch Your Startup</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Startup Media + Founder Community + Pitch Platform</p>
+          <h1>Build visibility, pitch with confidence, and connect with real investors.</h1>
+          <p>
+            Karo Pitch is powered by Karo Startup, a fast-growing entrepreneurship platform from
+            Noida. Since 2020, the team has focused on factual startup storytelling, mentorship,
+            and practical support for founders across India.
+          </p>
+          <div class="hero-actions">
+            <a href="#startups" class="btn btn-primary">Explore Featured Startups</a>
+            <button class="btn btn-secondary" data-open-modal="pitchModal">Submit Your Pitch</button>
+          </div>
+
+          <div class="hero-points">
+            <span>500K+ monthly readers</span>
+            <span>2,000+ startup stories</span>
+            <span>100+ contributors</span>
+            <span>50+ partners</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <article class="panel-card pulse-card">
+            <p class="pill">Live Network</p>
+            <h3>Founder-to-Investor Pipeline</h3>
+            <ul>
+              <li>Pitch visibility to active angels and VCs</li>
+              <li>Story-led startup profiles and traction highlights</li>
+              <li>Mentor feedback loop before investor conversations</li>
+            </ul>
+          </article>
+
+          <article class="panel-card">
+            <p class="pill warm">Partnership Spotlight</p>
+            <h3>MSME Support Stack</h3>
+            <p>
+              With B2B collaborations like Bulkpe, founders get access to practical tools such as
+              payment gateway and current-account support offers.
+            </p>
+          </article>
+        </aside>
+      </section>
+
+      <section class="ticker-wrap reveal" aria-label="Highlights">
+        <div class="ticker">
+          <span>Story-first startup visibility</span>
+          <span>Founder and freelancer discovery</span>
+          <span>Mentorship for early-stage teams</span>
+          <span>Factual startup reporting</span>
+          <span>IIT-Delhi alumni-led founding team</span>
+          <span>Tier-2 and Tier-3 founder focus</span>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">About Karo Startup</p>
+          <h2>From startup stories to startup outcomes</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story">
+            <p>
+              Karo Startup began around 2019/2020 to close the knowledge and mentorship gap for
+              new entrepreneurs. What started as startup storytelling has grown into a broader
+              ecosystem that supports founders, freelancers, and students.
+            </p>
+            <p>
+              The platform publishes daily startup journeys, funding updates, and business
+              breakdowns, while also enabling practical help through mentorship programs,
+              educational guidance, and brand partnerships.
+            </p>
+            <p>
+              Mission: empower entrepreneurs, celebrate innovation through factual reporting, and
+              create a support system where ambitious teams can grow.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <article class="metric-card">
+              <p class="metric-label">Monthly Readers</p>
+              <p class="metric-value" data-counter="500">0</p>
+              <small>K+ community reach</small>
+            </article>
+            <article class="metric-card">
+              <p class="metric-label">Published Stories</p>
+              <p class="metric-value" data-counter="2000">0</p>
+              <small>Founder and startup coverage</small>
+            </article>
+            <article class="metric-card">
+              <p class="metric-label">Contributors</p>
+              <p class="metric-value" data-counter="100">0</p>
+              <small>Writers and ecosystem voices</small>
+            </article>
+            <article class="metric-card">
+              <p class="metric-label">Partner Network</p>
+              <p class="metric-value" data-counter="50">0</p>
+              <small>Tech and financial collaborators</small>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="what-we-do" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">What Karo Startup Does</p>
+          <h2>Four focused pillars built for founders</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="point-icon orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="4.5" y="5" width="15" height="14" rx="2" stroke="currentColor" stroke-width="1.7" />
+                <path d="M8 9h8M8 13h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>Startup News and Storytelling</h3>
+            <p>
+              Daily founder journeys, funding news, startup case studies, and practical business
+              learnings for the Indian ecosystem.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <span class="point-icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="8.5" cy="9" r="3" stroke="currentColor" stroke-width="1.7" />
+                <circle cx="15.5" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.7" />
+                <path d="M4.5 18c.8-2.8 2.5-4.2 4.8-4.2s4 1.4 4.8 4.2M12.2 18c.6-1.9 1.8-2.8 3.4-2.8s2.8.9 3.4 2.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>Founder and Freelancer Platform</h3>
+            <p>
+              Founders can showcase startups and freelancers can connect with early-stage teams for
+              quality leads and project opportunities.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <span class="point-icon purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 4v12M8 8h8M7 16h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                <rect x="5" y="4" width="14" height="16" rx="2.5" stroke="currentColor" stroke-width="1.7" />
+              </svg>
+            </span>
+            <h3>Mentorship and Education</h3>
+            <p>
+              Guidance programs, startup learning support, and exposure opportunities for students
+              and first-time entrepreneurs.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <span class="point-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3.5" y="7" width="17" height="10" rx="2" stroke="currentColor" stroke-width="1.7" />
+                <path d="M7 11h10M7 14h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                <path d="M9 7V5.8A1.8 1.8 0 0 1 10.8 4h2.4A1.8 1.8 0 0 1 15 5.8V7" stroke="currentColor" stroke-width="1.7" />
+              </svg>
+            </span>
+            <h3>B2B Partnership Enablement</h3>
+            <p>
+              Collaborations with fintech and tech partners to deliver practical support for MSMEs
+              and startup operations.
+            </p>
+          </article>
+        </div>
+
+        <div class="capability-tabs" role="tablist" aria-label="Capabilities">
+          <button class="tab-btn active" data-panel="media">Media</button>
+          <button class="tab-btn" data-panel="community">Community</button>
+          <button class="tab-btn" data-panel="mentorship">Mentorship</button>
+          <button class="tab-btn" data-panel="partnerships">Partnerships</button>
+        </div>
+        <article id="capabilityPanel" class="capability-panel">
+          <h3>High-quality startup media engine</h3>
+          <p>
+            Consistent founder storytelling and factual reporting help startups build credibility
+            before they pitch.
+          </p>
+        </article>
+      </section>
+
+      <section id="how-it-works" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">How It Works</p>
+          <h2>A simple flow from pitch submission to investor visibility</h2>
+        </div>
+
+        <div class="workflow">
+          <div class="workflow-line" aria-hidden="true"></div>
+
+          <article class="step-card left">
+            <div class="step-card-top">
+              <span class="step-icon orange" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="5" y="4" width="14" height="16" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8 9h8M8 13h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="step-pill">Step 1</span>
+            </div>
+            <h3>Apply with your pitch deck</h3>
+            <p>Submit your startup deck and core details for evaluation.</p>
+          </article>
+          <div class="step-node">1</div>
+          <div class="workflow-spacer" aria-hidden="true"></div>
+
+          <div class="workflow-spacer" aria-hidden="true"></div>
+          <div class="step-node green">2</div>
+          <article class="step-card right">
+            <div class="step-card-top">
+              <span class="step-icon green" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="step-pill">Step 2</span>
+            </div>
+            <h3>Get shortlisted by KaroStartup</h3>
+            <p>Selected applications move ahead after the review process.</p>
+          </article>
+
+          <article class="step-card left">
+            <div class="step-card-top">
+              <span class="step-icon red" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M6 15.5V8.8A2.8 2.8 0 0 1 8.8 6h6.4A2.8 2.8 0 0 1 18 8.8v6.7" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8.5 12.5 11 15l4.5-4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="step-pill">Step 3</span>
+            </div>
+            <h3>Pitch live to investors</h3>
+            <p>Present your startup in front of active investor audiences.</p>
+          </article>
+          <div class="step-node">3</div>
+          <div class="workflow-spacer" aria-hidden="true"></div>
+
+          <div class="workflow-spacer" aria-hidden="true"></div>
+          <div class="step-node green">4</div>
+          <article class="step-card right">
+            <div class="step-card-top">
+              <span class="step-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 12h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M13.5 7.5 19 12l-5.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="step-pill">Step 4</span>
+            </div>
+            <h3>Raise funding and scale</h3>
+            <p>Convert momentum into funding conversations and growth opportunities.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="who-can-apply" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">Who Can Apply</p>
+          <h2>Built for ambitious builders across India</h2>
+        </div>
+
+        <div class="apply-grid">
+            <article class="apply-item">
+              <span class="apply-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M5.5 19c1.3-3.4 3.5-5 6.5-5s5.2 1.6 6.5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Students</h3>
+              <p>Students exploring entrepreneurship, internships, and startup careers.</p>
+            </article>
+            <article class="apply-item">
+              <span class="apply-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+              </span>
+              <h3>Solo Founders</h3>
+              <p>First-time founders validating ideas and preparing investor-ready pitches.</p>
+            </article>
+            <article class="apply-item">
+              <span class="apply-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4.5" y="6.5" width="15" height="11" rx="2" stroke="currentColor" stroke-width="1.7" />
+                  <path d="M8 10.5h8M8 13.5h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Early-stage Startups</h3>
+              <p>Teams looking for visibility, mentor support, and quality investor access.</p>
+            </article>
+            <article class="apply-item">
+              <span class="apply-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M5 8h14M7 5h10v14H7z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                  <path d="M9.5 12h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Freelancers</h3>
+              <p>Freelancers who want to connect with startup teams and premium leads.</p>
+            </article>
+        </div>
+      </section>
+
+      <section id="investors" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">Investor Value</p>
+          <h2>Get a cleaner pipeline of startup opportunities</h2>
+        </div>
+
+        <div class="investor-grid">
+          <article class="investor-card">
+            <span class="investor-icon gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 18h16M6.5 14.5V8.5M12 14.5V6.5M17.5 14.5v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <h3>Structured Discovery</h3>
+            <p>
+              Evaluate startups through consistent stories, business context, and traction-focused
+              summaries.
+            </p>
+          </article>
+          <article class="investor-card">
+            <span class="investor-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="m6 12.5 3.2 3.2L18 7.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6" />
+              </svg>
+            </span>
+            <h3>Founder Readiness Signals</h3>
+            <p>
+              Mentorship-backed preparation improves clarity in decks, positioning, and investor
+              communication.
+            </p>
+          </article>
+          <article class="investor-card">
+            <span class="investor-icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 12h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M13.5 7.5 19 12l-5.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="7" cy="12" r="3" stroke="currentColor" stroke-width="1.7" />
+              </svg>
+            </span>
+            <h3>Ecosystem Access</h3>
+            <p>
+              Engage with a broader mix of emerging founders from beyond metro startup clusters.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="startups" class="section reveal">
+        <div class="section-head">
+          <p class="eyebrow">Featured Startups</p>
+          <h2>Filter by sector and discover growth-ready teams</h2>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Startup filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="fintech">FinTech</button>
+          <button class="chip" data-filter="healthtech">HealthTech</button>
+          <button class="chip" data-filter="saas">SaaS</button>
+          <button class="chip" data-filter="d2c">D2C</button>
+        </div>
+
+        <div class="startup-grid">
+          <article class="startup-card" data-type="fintech">
+            <h3>PayOrbit</h3>
+            <p>Embedded payments and lending tools for neighborhood commerce.</p>
+            <span>FinTech</span>
+          </article>
+          <article class="startup-card" data-type="healthtech">
+            <h3>MediSwift</h3>
+            <p>Remote care workflow and diagnostics support for independent clinics.</p>
+            <span>HealthTech</span>
+          </article>
+          <article class="startup-card" data-type="saas">
+            <h3>StackPilot</h3>
+            <p>Cloud-ops intelligence to reduce cost leakage in fast-growing teams.</p>
+            <span>SaaS</span>
+          </article>
+          <article class="startup-card" data-type="d2c">
+            <h3>GlowRoot</h3>
+            <p>Science-first beauty brand with refill-oriented product design.</p>
+            <span>D2C</span>
+          </article>
+          <article class="startup-card" data-type="fintech">
+            <h3>LedgerLane</h3>
+            <p>Credit health workflows for first-generation entrepreneurs and MSMEs.</p>
+            <span>FinTech</span>
+          </article>
+          <article class="startup-card" data-type="saas">
+            <h3>LoopNest</h3>
+            <p>Product feedback analytics for startup teams shipping every week.</p>
+            <span>SaaS</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="cta reveal">
+        <p class="eyebrow">Final Call To Action</p>
+        <h2>Ready to tell your startup story to the right audience?</h2>
+        <p>
+          Join a founder-focused ecosystem that combines startup media, mentorship, and investor
+          visibility in one place.
+        </p>
+        <button class="btn btn-primary" data-open-modal="pitchModal">Pitch Now</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <p>Karo Pitch | Karo Startup Ecosystem</p>
+        <small>Built for founders, freelancers, investors, and students across India.</small>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.karostartup.com/" target="_blank" rel="noreferrer">Website</a>
+        <a href="https://www.instagram.com/karopitch/" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/company/karo-startup/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </footer>
+
+    <button class="floating-cta" data-open-modal="pitchModal" aria-label="Register or pitch now">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M4 12h16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+        <path d="M13.5 7.5 19 12l-5.5 4.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      Pitch Now
+    </button>
+
+    <dialog id="pitchModal" class="pitch-modal">
+      <form class="modal-content" id="pitchForm" method="dialog">
+        <button class="close-modal" type="button" aria-label="Close">x</button>
+        <h3>Submit Your Startup Pitch</h3>
+        <p>Share your details and the Karo Pitch team will contact you.</p>
+
+        <label for="founderName">Founder Name</label>
+        <input id="founderName" name="founderName" type="text" required />
+
+        <label for="startupName">Startup Name</label>
+        <input id="startupName" name="startupName" type="text" required />
+
+        <label for="stage">Startup Stage</label>
+        <select id="stage" name="stage" required>
+          <option value="">Select stage</option>
+          <option>Idea</option>
+          <option>MVP</option>
+          <option>Early Revenue</option>
+          <option>Growth</option>
+        </select>
+
+        <button class="btn btn-primary" type="submit">Submit Pitch</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </dialog>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
